@@ -19,3 +19,5 @@ Drive family folder 1KdxtA9DlH5rR2HLnF-qV60vQd8tLKjwd: books_master_v8 parts, EN
 
 ## Latest (2026-11-14)
 [line removed 2026-12-10: personal data]
+
+- 2026-11-14: guidance view built (do/dont/precautions only). Next: tie windows to rule timing + transits.
