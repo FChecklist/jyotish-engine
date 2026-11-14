@@ -13,3 +13,4 @@ Engines: NOT complete. Built: house model, technique engine, rules DB, chart wra
 Not done: other dasha systems (Narayana etc.), KP cusps, panchang end-times, ingress dates, rule normalisation (24,171 rules), method packs M2-M11, report assembler, Stage 1-3 pipeline, large dataset + locked test.
 2026-11-14 later: core/report.py builds the Step 1 report (chart D1-D60, panchang, KP lords, dasha, ashtakavarga both variants, transit, birth-time sensitivity). events/dos/donts/precautions/remedies are empty 'not_built' sections; calibration 'none'. Known limitation: KP block uses report ayanamsa, not Krishnamurti, until wired.
 2026-11-14 rule normalisation v1: 15.0% of rules parsed. Next: aspects ('aspecting', 'drishti'), lord-of-X-in-Y with qualifiers, own/exalted/debilitated sign states, yogas by name (Ruchaka etc.), Jaimini (Atmakaraka, karakamsa), Lal Kitab sleeping/awake states; then re-measure.
+[line removed 2026-12-10: personal data]
