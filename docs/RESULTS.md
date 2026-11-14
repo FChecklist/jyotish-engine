@@ -13,3 +13,10 @@ Conclusion: no demonstrated predictive skill yet. Next: bigger exact-date datase
 - 2026-11-14 Verification 009 (transit): 40 random dates 1900-2100 vs Swiss Ephemeris: worst longitude difference 60 arcsec (same geometric-vs-apparent effect as verification 001); sign mismatches 0; retrograde flags (Mars..Saturn) 0 mismatches; true node within 5 arcsec on all. Not tested: sign ingress dates, Sade Sati, Moon-based transit (Gochar) results, Vedha. Test: tests/verify_transit.py.
 - 2026-11-14 Rule normaliser v1 (core/rules_norm.py): of 24,171 rules, 3,625 (15.0%) are fully parsed into testable atoms (planet in house/sign, house lord in house, conjunction, kendra/trikona groups); 6,783 partial (qualifiers such as weak, aspected, alternatives: NOT evaluated); 13,763 unparsed. By system: lalkitab 36.7% parsed, kp 24%, parashari 9.8%, jaimini 0%, prasna 1%. A first audit found a misparse (slash = alternatives read as AND); fixed and tested. Hand tests pass (tests/test_rules_norm.py). Parsed does NOT mean the rule is true: it means the software can check whether a chart satisfies it. Tool: rules/normalise_all.py.
 [line removed 2026-12-10: personal data]
+
+## 010 — Parsed rules applied with weighted fit (2026-11-14)
+[line removed 2026-12-10: personal data]
+- By role: rule 189, remedy 95, event 45, foundation 32, donot 4, yoga 3. 296 have fit 1.0.
+- Most are generic per-planet-in-sign or Lal Kitab statements. They are tradition claims, NOT validated. Probability stays null, calibration none.
+- Lal Kitab uses the Aries-fixed frame (open question): fit is 0 or 1, one view only.
+- Tests: tests/test_apply_rules.py, and a report wiring check in tests/test_report.py. Full suite passes.
