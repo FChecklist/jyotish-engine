@@ -12,30 +12,30 @@ Conclusion: no demonstrated predictive skill yet. Next: bigger exact-date datase
 - 2026-11-14 Verification 008 (Ashtakavarga): 60 random charts (1900-2020, lat -50..60). All 8 row totals equal the BPHS fixed totals (48,49,39,54,56,52,39,49) and SAV=337 on 60/60. Sun BAV and Moon BAV rebuilt independently from BPHS tables match 60/60 -- but Moon matches only with variant 'bphs_plain'. PyJHora's defaults switch on four Moon/Venus variants (moon_benefic_9_from_moon, moon_malefic_9_from_mars, moon_benefic_2_from_jupiter, moon_malefic_12_from_jupiter), so the default Moon/Venus tables differ from my recalled table by a few bindus. Mars/Mercury/Jupiter/Venus/Saturn tables checked by totals only, not cell by cell. Which variant the books support is OPEN. Test: tests/verify_ashtakavarga.py.
 - 2026-11-14 Verification 009 (transit): 40 random dates 1900-2100 vs Swiss Ephemeris: worst longitude difference 60 arcsec (same geometric-vs-apparent effect as verification 001); sign mismatches 0; retrograde flags (Mars..Saturn) 0 mismatches; true node within 5 arcsec on all. Not tested: sign ingress dates, Sade Sati, Moon-based transit (Gochar) results, Vedha. Test: tests/verify_transit.py.
 - 2026-11-14 Rule normaliser v1 (core/rules_norm.py): of 24,171 rules, 3,625 (15.0%) are fully parsed into testable atoms (planet in house/sign, house lord in house, conjunction, kendra/trikona groups); 6,783 partial (qualifiers such as weak, aspected, alternatives: NOT evaluated); 13,763 unparsed. By system: lalkitab 36.7% parsed, kp 24%, parashari 9.8%, jaimini 0%, prasna 1%. A first audit found a misparse (slash = alternatives read as AND); fixed and tested. Hand tests pass (tests/test_rules_norm.py). Parsed does NOT mean the rule is true: it means the software can check whether a chart satisfies it. Tool: rules/normalise_all.py.
-[line removed 2026-12-10: personal data]
+- [removed 2026-12-10: personal data; kept in the private file only]
 
 ## 010 — Parsed rules applied with weighted fit (2026-11-14)
-[line removed 2026-12-10: personal data]
+- 24,171 rules read; only fully parsed ones (about 15%) can be applied. [removed 2026-12-10: personal data; kept in the private file only]
 - By role: rule 189, remedy 95, event 45, foundation 32, donot 4, yoga 3. 296 have fit 1.0.
 - Most are generic per-planet-in-sign or Lal Kitab statements. They are tradition claims, NOT validated. Probability stays null, calibration none.
 - Lal Kitab uses the Aries-fixed frame (open question): fit is 0 or 1, one view only.
 - Tests: tests/test_apply_rules.py, and a report wiring check in tests/test_report.py. Full suite passes.
 
 ## 011 — Guidance view (2026-11-14)
-[line removed 2026-12-10: personal data]
+- [removed 2026-12-10: personal data; kept in the private file only]
 - Test caught a bug: remedy text was not checked by the safety filter. Fixed.
 
 ## 012 — Daily and Sun-sign guidance (2026-11-14)
 - Tests: tara counts, Rahu Kaal for all 7 weekdays, gochara hand cases (BK13_0019, 0021, 0007, 0006, 0005), vedha table equals DB text, Sun ingress moments checked against Swiss Ephemeris (within 0.02 deg of a sign border), end-to-end 3+3 with no reasons in the user view, diary scorer detects a planted link and ignores noise.
 - Window for 14 Nov 2026: Sun in Libra, 17 Oct to 16 Nov. Not yet measured against any outcome.
-[line removed 2026-12-10: personal data]
+- [removed 2026-12-10: personal data; kept in the private file only]
 
-## 013 — Event backtest of the daily and Sun-sign signals (2026-11-14)
-- tune/event_backtest.py. Data: only Rajat has dated events (20 with exact day, births excluded). family member A, family member B, family member C have none beyond marriage and births, so nothing can be tested for them yet.
-- Each event day scored on his chart (daily net score, Chandra Bala, Tara good/bad, gochara score), versus random days within +-400 days (120 per event), 5000 permutations.
-- Result: net p=0.74, Chandra p=0.43, Tara good p=0.96 (events fall on good-Tara days LESS than chance), Tara bad p=0.09, gochara p=0.30. Five tests, so p=0.09 is not significant after correction.
+## 013 Event backtest [removed 2026-12-10: personal data; kept in the private file only]
+- [removed 2026-12-10: personal data; kept in the private file only]
+- [removed 2026-12-10: personal data; kept in the private file only]
+- [removed 2026-12-10: personal data; kept in the private file only]
 - Meaning: no measured signal. The do/dont lists stay unvalidated tradition claims. Consistent with the earlier chance-level tests.
-- Caveats: event dates may be rounded (some on 1st or 15th); event cities differ (Delhi used for panchang); many events are job changes, which are not clearly "auspicious start" days. Small sample (20).
+- [removed 2026-12-10: personal data; kept in the private file only]
 
 ## 014 — Dignity and aspect atoms (2026-11-14)
 - tests/test_dignity.py: dignity tables hand-checked, aspect counts (Jupiter and Saturn aspect exactly 3 houses per view: fits over 12 houses sum to 3), nodes not silently dropped, fit equals the dignity of the sign.
@@ -73,9 +73,9 @@ Conclusion: no demonstrated predictive skill yet. Next: bigger exact-date datase
 ## 020 (2026-11-15) multi-sign houses in every chart
 - tests/test_chart_views.py added; all tests pass; verify_divisional still 40/40 for D45, D60.
 
-## 021 (2026-11-15) event test on 10 dated email events (Rajat)
-- tune/event_backtest.py now accepts a private events file. 10 documented events (jobs, company, registrations, travel, education). Daily net score, Chandra, tara and gochara versus random days within +-400 days.
-- Result: no signal. net observed -1.0 vs null -0.30 (p higher 0.89); tara good 0.40 vs 0.57; gochara -2.7 vs -3.1 (p 0.34). All at or below chance. n=10 is too small to show a modest effect and some events are weak (flight, domain). This gives no support to the daily-quality score.
+## 021 (2026-11-15) [removed 2026-12-10: personal data; kept in the private file only]
+- [removed 2026-12-10: personal data; kept in the private file only]
+- [removed 2026-12-10: personal data; kept in the private file only]
 
 ## 022 (2026-11-15) strength atom (Shadbala)
 - New atom strength (strong = Shadbala ratio >= 1, weak < 1) from PyJHora shad_bala (core/strength.py, tests/test_strength.py). Threshold is a reading choice. Conversion of 1,869 strength-text rules in progress; ledger not re-measured yet.
