@@ -18,7 +18,7 @@ Drive family folder 1KdxtA9DlH5rR2HLnF-qV60vQd8tLKjwd: books_master_v8 parts, EN
 
 
 ## Latest (2026-11-14)
-- apply_rules + weighted fit wired into report (build(..., rules_glob=...)). 369 rules fired on Rajat's chart, all unvalidated. Next: parser coverage (15%), KP ayanamsa wiring, D1 load.
+- apply_rules + weighted fit wired into report (build(..., rules_glob=...)). [personal chart count removed 2026-12-10]
 
 - 2026-11-14: guidance view built (do/dont/precautions only). Next: tie windows to rule timing + transits.
 
@@ -60,4 +60,4 @@ Done: full AI conversion (140 batches), audit, merge (`tune/convert/merge_ai.py`
 - Cloudflare D1 jyotish-rules is empty; R2 off; nothing deployed.
 - 06:00 daily chain broken (18 and 19 Nov missed); the 17:42 plan task is still enabled. Owner to decide.
 - Open owner decisions: birth data in old public git history (make repo private, then rewrite); cloud box status.
-- Eshani and Pehu: one does BBA culinary arts, the other BBA law; which is which is unknown.
+- [removed 2026-12-10: personal data; kept in the private file only]
