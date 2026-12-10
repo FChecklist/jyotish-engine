@@ -35,7 +35,7 @@ Based on many techniques and astrologers (Parashari, KP, Jaimini, Lal Kitab, Nad
   - gautam_rules_final_v2_part_00/01/02.jsonl (ids 1XZfC4ycD46VjBXAP77bi-my_-7oWVcjQ, 14dUpEuguYxtNc-D3ZJy6p-NLn5auXYPE, 1sxdgY0Zyu4k0YufQf5I0rFlsYACvUfXn) = the 5,259 Gautam rules
   - astro_engine_code.zip (older), astro_engine_code_v2.zip 1NNp_vGmwJRRzvW7DFzgUYibHFYGMFoA0 (code of the dual-chart panchang tools)
   - panchang_daily: folder 1qnKb0Cee6DRzcCjSEZ8_vZnNiZmHCJel (monthly files astro_panchang_v2_YYYY-MM.txt; ids in section 5)
-  - Family 10/10/10 files folder 1B3-SvZM3X6Qe8UNJhPEVvoY9UazxO-wd: Rajat_3_do_dont_predictions.txt 1r6rN9NWmC0bpEJzVqZ6J7lK-vMX9_5-a, family member A_ 1DAuyye5QOtbMQIIT6LjqddwR_T9PpVrh, family member B_ 1tIgZEA1wfl5e18djNth7NImqtbjhtP46, family member C_ 1yhc-591WKrqmTxyW1xG5QOubLD6r8Lwd (plus 1_rules_applied and 2_monthly_plan per person, same folder)
+  - Family 10/10/10 files folder 1B3-SvZM3X6Qe8UNJhPEVvoY9UazxO-wd: Rajat_3_do_dont_predictions.txt 1r6rN9NWmC0bpEJzVqZ6J7lK-vMX9_5-a, family_member_A_ 1DAuyye5QOtbMQIIT6LjqddwR_T9PpVrh, family_member_B_ 1tIgZEA1wfl5e18djNth7NImqtbjhtP46, family_member_C_ 1yhc-591WKrqmTxyW1xG5QOubLD6r8Lwd (plus 1_rules_applied and 2_monthly_plan per person, same folder)
   - astro_workspace_backup_2026-11-13.zip (this handoff's backup: all engine code, backtest, book rules v2, panchang tools, logs). UNZIP FIRST when the workspace is empty.
 - Daily plan logs: folder 176CIvIpXhlpqw8mVTCRNLNmQBzGy7x7Y (plan_<date>.txt, score_<date>.txt).
 - Transcripts folder "YouTube Transcripts - Brajesh Gautam": 1oX9mn5fCK8AEnoCsQfxfiyZJ4VTOv2NT (flat; also holds the 00_* laptop package).
@@ -53,7 +53,7 @@ Engine (folder engine/):
 ## 4b. JYOTISH SUITE v1 (the 4-engine software, built 13 Nov 2026)
 - Code: astro/suite/ (rules.py unified loader of 12,119 rules; cond.py text-condition parser + matcher; suite_engines.py = Suite class with events(), timing(), do_dont(), remedies(), report(); run_suite.py CLI; backtest_rules.py; README.md; unparsed.tsv = the 9,171 rules not yet machine-readable).
 - Run: `python astro/suite/run_suite.py --name X --dob YYYY-MM-DD --tob HH:MM:SS --tz 5.5 --lat .. --lon .. --start .. --end .. --on YYYY-MM-DD --out file.txt`.
-- Drive: jyotish_suite_v1.zip (self-contained: code + rules, unzip into /home/claude) and 4 family reports Rajat/family member A/family member B/family member C_suite_2026-11-13.txt in the Family Vedic Analysis folder.
+- Drive: jyotish_suite_v1.zip (self-contained: code + rules, unzip into /home/claude) and 4 family reports Rajat/family member A/family member B/family_member_C_suite_2026-11-13.txt in the Family Vedic Analysis folder.
 - Result: rule layer alone mean percentile 52.3 (z +1.0), top-20% 16% -> not better than chance. Label it a pattern organiser.
 - Upgrade path: (1) raise parse coverage from 24% by handling more phrasings in cond.py (look at unparsed.tsv by frequency), (2) better area/polarity labelling, (3) frozen train/test weight fitting, (4) day-level layer using the panchang flags, (5) combine with transcripts rules when available.
 
