@@ -13,7 +13,7 @@ Engines: NOT complete. Built: house model, technique engine, rules DB, chart wra
 Not done: other dasha systems (Narayana etc.), KP cusps, panchang end-times, ingress dates, rule normalisation (24,171 rules), method packs M2-M11, report assembler, Stage 1-3 pipeline, large dataset + locked test.
 2026-11-14 later: core/report.py builds the Step 1 report (chart D1-D60, panchang, KP lords, dasha, ashtakavarga both variants, transit, birth-time sensitivity). events/dos/donts/precautions/remedies are empty 'not_built' sections; calibration 'none'. Known limitation: KP block uses report ayanamsa, not Krishnamurti, until wired.
 2026-11-14 rule normalisation v1: 15.0% of rules parsed. Next: aspects ('aspecting', 'drishti'), lord-of-X-in-Y with qualifiers, own/exalted/debilitated sign states, yogas by name (Ruchaka etc.), Jaimini (Atmakaraka, karakamsa), Lal Kitab sleeping/awake states; then re-measure.
-[line removed 2026-12-10: personal data]
+2026-11-14: core/house_signs.py built: per house, signs under whole/equal/equal-mid/sripati/porphyry/KP-placidus with votes, plus D9 layer and planet-house shifts across systems. [personal chart result removed 2026-12-10]
 
 ## 2026-11-14 update
 - DONE: core/apply_rules.py, Lal Kitab frame in influence.fit, report events/dos/donts/remedies filled (status built_unvalidated) when rules_glob is passed.
@@ -39,4 +39,4 @@ Not done: other dasha systems (Narayana etc.), KP cusps, panchang end-times, ing
 - Built today: nakshatra module, activation ages, outer planets, strength atom (Shadbala), 8-agent astrologer review process, event test on 10 email events (no signal).
 - Ledger 34.4% runnable. Still not built: Jaimini engine (1,473 rules touching), Lal Kitab states/debts (2,764), dasha systems beyond Vimshottari (3,325 partial), divisional-chart rules (2,275), Tajika (358), doshas/Sade Sati helper (256), upagrahas (353), free text (10,052 rules, need reading).
 - New rule files are NOT yet in the daily guide globs (lalkitab_web_v1, nakshatra_books_v1, outer_planets_v1, atoms_ai_v6 loads automatically). Decide before adding: they change daily output.
-- Biggest accuracy risk: birth time unknown for Rajat (lagna [removed]). Rectification needed. No accuracy measured.
+- Biggest accuracy risk: birth time for the owner is not stored in this public repo. Rectification needed. No accuracy measured.

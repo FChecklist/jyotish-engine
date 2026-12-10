@@ -62,8 +62,8 @@ Engine (folder engine/):
 - Data: Drive folder panchang_daily 1qnKb0Cee6DRzcCjSEZ8_vZnNiZmHCJel. File ids: 2026-11 1IY9bp2Ll0_2O_FDRwYtWVS8ysBtqo7m4; 2026-12 1GIHHIb27UQDORp0x0BQTmzoYKt03VUQT; 2027-01 1x94X0z_KSokQdNAz8I9hJvrgDXzMqcXN; 2027-02 1pvtBx6j5VPzAKRx-vxkkTpJqM2DCdeCZ; 2027-03 1hBPKDOhwvvcg2ZMmiebjTAKzoii16BY3; 2027-04 1VsHX6BRhWazItUVyTjpDqAFCdtMgOEFm; 2027-05 1SzrnFIcsBhR0eLboz-dU0DGtLLKZdftJ; 2027-06 1JaHiiDsVRZdZXR_n8VOasJ5PyAkPHUfy; 2027-07 1KvSFWpBqbJ-A9gpEXUEOWhiq33-i4vRZ; 2027-08 1ybCmTDiVynx7LquO4QcoR_sqMgojKCIj; 2027-09 1chC3QlXuwyxdm6BvndZpCwyBxlSySeyx; 2027-10 1MdMi67-dWF7dqFM2RdrH5ECF2XfWTF6T; 2027-11 12k0C0fJCGLr7sAOR6C6pNqpwQWtBbw1b; 2027-12 1CD9AX0zRYaJBZ80ETBG16Tc95pgEQqim. Block per day starts "## YYYY-MM-DD". Checked against a web panchang for 12 Nov 2026 (within 2 min).
 - Scheduled task: name "Daily plan for tomorrow (panchang)", id trig_01LURE7g3fGh64hBJYEHbXLt, runs every day 17:42 IST (message lands ~18:00), sends 3 DO + 3 AVOID + 3 MIGHT HAPPEN for TOMORROW, then logs plan_<date>.txt in the log folder. The user can reply hit/miss; save as score_<date>.txt. After 30 days compare hit rate of [both] vs [Leo] vs [Cancer]. Its full prompt is stored in the task (view with list_triggers).
 - For "today" requests: open today's block in the month file (or pan/ locally), do NOT use the 10-day engine. Translate flags: avoid new starts in Rikta / Vishti / Rahu Kaal / Yamaganda / bad tara-bala / bad yoga; do important calls in Abhijit; finishing work in Ketu nakshatras.
-[line removed 2026-12-10: personal data]
-[line removed 2026-12-10: personal data]
+- [removed 2026-12-10: personal data; kept in the private file only]
+- [removed 2026-12-10: personal data; kept in the private file only]
 - Possible upgrade (user has not asked yet, I offered): write Do/Don't/Events text for every day of the 13 months into panchang_daily.
 
 ## 6. Rule databases
@@ -91,7 +91,7 @@ Engine (folder engine/):
 - Domain specificity 48.8 (chance 50). Per area combined: career 61.0, children 58.0, marriage 46.5, status 39.2, foreign 46.8, setback 50.1.
 - Weights were fixed before the test and not tuned afterwards (to avoid overfitting). Birth data and event dates came from my memory, which limits the test.
 - Conclusion: no proven skill. If it stays near chance after adding book rules and a frozen train/test split, call the system a "pattern organiser", not a predictor. Every report must say this.
-- Same message from Rajat's own life: 25 dated events, no rule beat random timing, and nothing separated chart A from B.
+- [removed 2026-12-10: personal data; kept in the private file only]
 
 ## 9. Family reports (yr/ folder, Drive family folder)
 Per person: 1_rules_applied, 2_monthly_plan (12 months), 3_do_dont_predictions (10 Do, 10 Don't, 10 Predictions with date windows and confidence), plus <Name>_timeline. README method and limits: yr/00_README_method_and_limits.txt. family member A's lagna is also uncertain (Libra / Scorpio). Correction: older file family_two_lagna_analysis_2026-11-13.txt missed Rajat's Sade Sati peak; use the yr/ files.
