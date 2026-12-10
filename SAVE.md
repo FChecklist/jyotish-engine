@@ -24,7 +24,7 @@ Drive family folder 1KdxtA9DlH5rR2HLnF-qV60vQd8tLKjwd: books_master_v8 parts, EN
 
 - 2026-11-14: guide.py gives 3 do + 3 dont daily and per Sun-sign month for each person. Next: scheduled daily delivery, diary sheet, transit-condition parser for the remaining DB rules.
 
-- 2026-11-14 night: event backtest = chance. Daily send_later chain set for 06:00 IST. Need dated events for Pallavi, Eshani, Pehu.
+- 2026-11-14 night: event backtest = chance. Daily send_later chain set for 06:00 IST. Need dated events for family member A, family member B, family member C.
 
 - 2026-11-14 night: ledger + dignity/aspect atoms done. Parsed 13.5%. Biggest blocks left: free-text 9,830, strength, dasha, Lal Kitab states, Jaimini.
 
@@ -33,7 +33,7 @@ Drive family folder 1KdxtA9DlH5rR2HLnF-qV60vQd8tLKjwd: books_master_v8 parts, EN
 - 2026-11-14 night 3: AI conversion pilot done (98% precision, 11% yield). Parser silent-drop bug fixed (parsed 4,508). Full run awaiting Rajat go/no-go.
 
 ## Save 2026-11-14 late
-Done: full AI conversion (140 batches), audit, merge (`tune/convert/merge_ai.py`), `coverage.py` now counts executable rules (8,325). Daily conflict fix. Pending: purge birth data from git history (user decision), diary ratings, events for Pallavi/Eshani/Pehu, Drive backup of docs, D1 load, daily 06:00 chain (check it is alive).
+Done: full AI conversion (140 batches), audit, merge (`tune/convert/merge_ai.py`), `coverage.py` now counts executable rules (8,325). Daily conflict fix. Pending: purge birth data from git history (user decision), diary ratings, events for family member A/family member B/family member C, Drive backup of docs, D1 load, daily 06:00 chain (check it is alive).
 
 2026-11-14 late: lagna_sign atom done, 1,330 rules added (atoms_ai_v3). Ledger 9,655/29,430. Next: blind audit of v3 sample, then aspect/malefic/benefic/lord/afflict atoms. Chain 06:00 IST alive.
 

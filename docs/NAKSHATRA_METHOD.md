@@ -1,6 +1,6 @@
 # Nakshatra method (spec, written before code) - 2026-11-15
 
-Goal: turn the English nakshatra books into checkable rules and apply them step by step to Rajat, Pallavi, Eshani, Pehu.
+Goal: turn the English nakshatra books into checkable rules and apply them step by step to Rajat, family member A, family member B, family member C.
 
 ## Sources (English, archive.org)
 - RK: Raj Kumar, Role of Nakshatra in Astrology (5 chunks)

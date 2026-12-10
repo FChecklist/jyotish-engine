@@ -11,7 +11,7 @@ READ THIS FIRST. The cloud workspace (/home/claude/astro) is temporary and can d
 ## 1. Goal
 One software system that works for ANY birth data, with four engines:
 1. Event prediction (what).  2. Timing of events (when).  3. Do / don't advice.  4. Remedies.
-Based on many techniques and astrologers (Parashari, KP, Jaimini, Lal Kitab, Nadi, Prasna, Ashtakvarga, Gautam, K.N. Rao, Deepanshu Giri, Poonam Swami, Saptarishis and classical books). Test on famous people for accuracy; then run for Rajat, Pallavi (wife), Eshani and Pehu (daughters). Sources: Gautam database, other rule modules, Drive PDFs, archive.org English books, YouTube transcripts.
+Based on many techniques and astrologers (Parashari, KP, Jaimini, Lal Kitab, Nadi, Prasna, Ashtakvarga, Gautam, K.N. Rao, Deepanshu Giri, Poonam Swami, Saptarishis and classical books). Test on famous people for accuracy; then run for Rajat, family member A (wife), family member B and family member C (daughters). Sources: Gautam database, other rule modules, Drive PDFs, archive.org English books, YouTube transcripts.
 
 ## 2. Status at a glance
 | Area | State |
@@ -19,7 +19,7 @@ Based on many techniques and astrologers (Parashari, KP, Jaimini, Lal Kitab, Nad
 | Chart maths (Swiss Ephemeris) | DONE, works for any date/place |
 | Engines 1-4 (event/timing, do-dont, remedies) | DONE as v1, command-line + report. Uses 5 techniques scoring. Does NOT yet use the book/Gautam rules in its scoring (only Lal Kitab + Gautam remedies text lookup) |
 | Backtest on 19 famous people / 158 events | DONE. Result: NO skill better than chance (see section 8) |
-| Family reports (Rajat, Pallavi, Eshani, Pehu), 1 Nov 2026 to 30 Oct 2027 | DONE, in Drive |
+| Family reports (Rajat, family member A, family member B, family member C), 1 Nov 2026 to 30 Oct 2027 | DONE, in Drive |
 | Daily panchang file Nov 2026 to Dec 2027 for Rajat (2 lagna charts) | DONE, in Drive |
 | Daily 3 do / 3 avoid / 3 might-happen message | RUNNING as scheduled task every day 17:42 IST (section 5) |
 | Gautam rule database | 5,259 rules, in Drive (3 part files) |
@@ -31,11 +31,11 @@ Based on many techniques and astrologers (Parashari, KP, Jaimini, Lal Kitab, Nad
 ## 3. Google Drive map (permanent)
 - Astrology root folder: 1yZaA-2TOH7kJm6PhyV4YDfWo_mDO8Sf0 (user's consolidated astrology folder).
 - Family Vedic Analysis - Nov 2026: folder 1KdxtA9DlH5rR2HLnF-qV60vQd8tLKjwd. Contains:
-  - Family Vedic Analysis - Nov 2026 (Rajat, Pallavi, Eshani, Pehu): Google Doc 14X6EmEDkfyMgpZDj0VrVzQRZyoZNyVdjFR51xz1UmKs
+  - Family Vedic Analysis - Nov 2026 (Rajat, family member A, family member B, family member C): Google Doc 14X6EmEDkfyMgpZDj0VrVzQRZyoZNyVdjFR51xz1UmKs
   - gautam_rules_final_v2_part_00/01/02.jsonl (ids 1XZfC4ycD46VjBXAP77bi-my_-7oWVcjQ, 14dUpEuguYxtNc-D3ZJy6p-NLn5auXYPE, 1sxdgY0Zyu4k0YufQf5I0rFlsYACvUfXn) = the 5,259 Gautam rules
   - astro_engine_code.zip (older), astro_engine_code_v2.zip 1NNp_vGmwJRRzvW7DFzgUYibHFYGMFoA0 (code of the dual-chart panchang tools)
   - panchang_daily: folder 1qnKb0Cee6DRzcCjSEZ8_vZnNiZmHCJel (monthly files astro_panchang_v2_YYYY-MM.txt; ids in section 5)
-  - Family 10/10/10 files folder 1B3-SvZM3X6Qe8UNJhPEVvoY9UazxO-wd: Rajat_3_do_dont_predictions.txt 1r6rN9NWmC0bpEJzVqZ6J7lK-vMX9_5-a, Pallavi_ 1DAuyye5QOtbMQIIT6LjqddwR_T9PpVrh, Eshani_ 1tIgZEA1wfl5e18djNth7NImqtbjhtP46, Pehu_ 1yhc-591WKrqmTxyW1xG5QOubLD6r8Lwd (plus 1_rules_applied and 2_monthly_plan per person, same folder)
+  - Family 10/10/10 files folder 1B3-SvZM3X6Qe8UNJhPEVvoY9UazxO-wd: Rajat_3_do_dont_predictions.txt 1r6rN9NWmC0bpEJzVqZ6J7lK-vMX9_5-a, family_member_A_ 1DAuyye5QOtbMQIIT6LjqddwR_T9PpVrh, family_member_B_ 1tIgZEA1wfl5e18djNth7NImqtbjhtP46, family_member_C_ 1yhc-591WKrqmTxyW1xG5QOubLD6r8Lwd (plus 1_rules_applied and 2_monthly_plan per person, same folder)
   - astro_workspace_backup_2026-11-13.zip (this handoff's backup: all engine code, backtest, book rules v2, panchang tools, logs). UNZIP FIRST when the workspace is empty.
 - Daily plan logs: folder 176CIvIpXhlpqw8mVTCRNLNmQBzGy7x7Y (plan_<date>.txt, score_<date>.txt).
 - Transcripts folder "YouTube Transcripts - Brajesh Gautam": 1oX9mn5fCK8AEnoCsQfxfiyZJ4VTOv2NT (flat; also holds the 00_* laptop package).
@@ -53,7 +53,7 @@ Engine (folder engine/):
 ## 4b. JYOTISH SUITE v1 (the 4-engine software, built 13 Nov 2026)
 - Code: astro/suite/ (rules.py unified loader of 12,119 rules; cond.py text-condition parser + matcher; suite_engines.py = Suite class with events(), timing(), do_dont(), remedies(), report(); run_suite.py CLI; backtest_rules.py; README.md; unparsed.tsv = the 9,171 rules not yet machine-readable).
 - Run: `python astro/suite/run_suite.py --name X --dob YYYY-MM-DD --tob HH:MM:SS --tz 5.5 --lat .. --lon .. --start .. --end .. --on YYYY-MM-DD --out file.txt`.
-- Drive: jyotish_suite_v1.zip (self-contained: code + rules, unzip into /home/claude) and 4 family reports Rajat/Pallavi/Eshani/Pehu_suite_2026-11-13.txt in the Family Vedic Analysis folder.
+- Drive: jyotish_suite_v1.zip (self-contained: code + rules, unzip into /home/claude) and 4 family reports Rajat/family member A/family member B/family_member_C_suite_2026-11-13.txt in the Family Vedic Analysis folder.
 - Result: rule layer alone mean percentile 52.3 (z +1.0), top-20% 16% -> not better than chance. Label it a pattern organiser.
 - Upgrade path: (1) raise parse coverage from 24% by handling more phrasings in cond.py (look at unparsed.tsv by frequency), (2) better area/polarity labelling, (3) frozen train/test weight fitting, (4) day-level layer using the panchang flags, (5) combine with transcripts rules when available.
 
@@ -94,7 +94,7 @@ Engine (folder engine/):
 - [removed 2026-12-10: personal data; kept in the private file only]
 
 ## 9. Family reports (yr/ folder, Drive family folder)
-Per person: 1_rules_applied, 2_monthly_plan (12 months), 3_do_dont_predictions (10 Do, 10 Don't, 10 Predictions with date windows and confidence), plus <Name>_timeline. README method and limits: yr/00_README_method_and_limits.txt. Pallavi's lagna is also uncertain (Libra / Scorpio). Correction: older file family_two_lagna_analysis_2026-11-13.txt missed Rajat's Sade Sati peak; use the yr/ files.
+Per person: 1_rules_applied, 2_monthly_plan (12 months), 3_do_dont_predictions (10 Do, 10 Don't, 10 Predictions with date windows and confidence), plus <Name>_timeline. README method and limits: yr/00_README_method_and_limits.txt. family member A's lagna is also uncertain (Libra / Scorpio). Correction: older file family_two_lagna_analysis_2026-11-13.txt missed Rajat's Sade Sati peak; use the yr/ files.
 
 ## 10. Tool limits and lessons (so I do not repeat mistakes)
 - Shell proxy blocks archive.org, YouTube, googleapis and transcript sites (403). Only package registries and GitHub work. Use Claude in Chrome for archive.org (fetch /stream/<id>_djvu.txt and read the <pre>).
