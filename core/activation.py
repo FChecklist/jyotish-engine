@@ -29,7 +29,7 @@ def load_nak_ages(path=None):
         path = os.environ.get('NAK_AGES_PATH') or DEFAULT_NAK_AGES
     by = {}
     for p in glob.glob(path):
-        for l in open(p):
+        for l in open(p, encoding='utf-8'):
             r = json.loads(l); by.setdefault(r['nakshatra'], []).append(r)
     return by
 def nak_status(nak_name, age, by):
