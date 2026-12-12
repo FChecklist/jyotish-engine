@@ -30,4 +30,23 @@ try:
     assert A.load_nak_ages() == {}
 finally:
     del os.environ['NAK_AGES_PATH']
+# 5. A folder given as the path is skipped, not an error.
+with tempfile.TemporaryDirectory() as d:
+    os.environ['NAK_AGES_PATH'] = d
+    try:
+        assert A.load_nak_ages() == {}
+    finally:
+        del os.environ['NAK_AGES_PATH']
+
+# 6. A bad JSON line and a blank line are skipped; the good line still loads.
+with tempfile.TemporaryDirectory() as d:
+    f = os.path.join(d, 'nak.jsonl')
+    with open(f, 'w', encoding='utf-8') as fh:
+        fh.write('not json\n\n' + json.dumps({'nakshatra': 'Swati', 'id': 'y', 'ages': [1], 'kinds': [], 'text': 't', 'source': 's'}) + '\n')
+    os.environ['NAK_AGES_PATH'] = f
+    try:
+        got = A.load_nak_ages()
+    finally:
+        del os.environ['NAK_AGES_PATH']
+    assert [r['id'] for r in got.get('Swati', [])] == ['y'], got
 print('test_nak_ages_path ok')
