@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2 - 2026-12-12 (not released to users)
+
+- Second audit of 0.1.1 (report C:/ct/_scratch/p11-audit2-d9a9d1d.md) found: two files still had /home/claude paths (core/guide.py, tests/test_daily.py). Both now read an environment variable (AI_ATOMS_GLOB, JYOTISH_CODE_RULES) instead.
+- load_nak_ages skips folders, blank lines and bad JSON lines instead of stopping.
+- Correction to 0.1.1: rules/nakshatra_ages_v1.jsonl is NOT in this repo. Until it is added (or NAK_AGES_PATH is set), nakshatra statements are empty.
+- Tests added for folder path and bad lines (tests/test_nak_ages_path.py).
+- Not fixed here: about 20 other Python files still hold /home/claude paths (tune/, ref/, tech/, suite/, engine_legacy/). Separate change.
+
 ## 0.1.1 - 2026-12-12 (not released to users)
 
 - core/activation.py: the nakshatra age file path no longer points to another machine. It comes from the NAK_AGES_PATH environment variable, else a file inside this repo; a missing file gives no statements instead of an error.

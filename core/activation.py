@@ -20,8 +20,8 @@ def planet_status(age, window=1):
             rows[p] = {'ages': list(ms), 'status': st}
         out[k] = {'source': s['source'], 'planets': rows}
     return out
-# Where the nakshatra age file is: first the NAK_AGES_PATH environment variable, else the file inside this repo.
-# The old default was a path from another machine, which fails everywhere else. A missing file now gives no statements (empty result) instead of an error.
+# Where the nakshatra age file is: first the NAK_AGES_PATH environment variable, else rules/nakshatra_ages_v1.jsonl in this repo.
+# That file is NOT shipped in this repo yet, so by default there are no nakshatra statements (empty result, no error).
 _REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 DEFAULT_NAK_AGES = os.path.join(_REPO_ROOT, 'rules', 'nakshatra_ages_v1.jsonl')
 def load_nak_ages(path=None):
@@ -29,8 +29,17 @@ def load_nak_ages(path=None):
         path = os.environ.get('NAK_AGES_PATH') or DEFAULT_NAK_AGES
     by = {}
     for p in glob.glob(path):
-        for l in open(p, encoding='utf-8'):
-            r = json.loads(l); by.setdefault(r['nakshatra'], []).append(r)
+        if not os.path.isfile(p):   # skip folders that match the pattern
+            continue
+        with open(p, encoding='utf-8') as fh:
+            for l in fh:
+                if not l.strip():
+                    continue
+                try:
+                    r = json.loads(l)
+                    by.setdefault(r['nakshatra'], []).append(r)
+                except (ValueError, KeyError, TypeError):
+                    continue   # skip a bad line; the rest of the file still loads
     return by
 def nak_status(nak_name, age, by):
     """Book age statements for the birth nakshatra, marked whether the current age falls inside the quoted range or near a quoted age."""

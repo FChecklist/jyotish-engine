@@ -25,8 +25,8 @@ r = G.assess(0, sg(p2=7)); assert r[2]['result'] == 'very_adverse'              
 r = G.assess(0, sg(p4=10)); assert r[4]['result'] == 'favourable'                        # 11th always good BK13_0005
 assert G.moorthi(6, 0)['result'] == 'adverse' and G.moorthi(6, 4)['result'] == 'good' and G.moorthi(4, 4)['moorthi'] == 'iron'
 # vedha table equals the DB text when the DB is present
-dbp = '/home/claude/jyotish-code/rules'
-if os.path.isdir(dbp):
+dbp = os.environ.get('JYOTISH_CODE_RULES', '')   # set to the jyotish-code rules folder to run this check; unset = skipped
+if dbp and os.path.isdir(dbp):
     import apply_rules, re
     rows = {r['id']: r for r in apply_rules.load(dbp + '/books_master_v8.part*.jsonl') if r['system'] == 'gochara'}
     for i, p in (('BK13_0022', 0), ('BK13_0025', 3), ('BK13_0027', 5), ('BK13_0023', 1)):
