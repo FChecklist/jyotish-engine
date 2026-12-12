@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 - 2026-12-12 (not released to users)
+
+- core/activation.py: the nakshatra age file path no longer points to another machine. It comes from the NAK_AGES_PATH environment variable, else a file inside this repo; a missing file gives no statements instead of an error.
+- tests/test_nak_ages_path.py added and listed in tests/run_all.sh.
+
 ## 0.1.0 - 2026-12-11 (first versioned record; not released to users)
 
 - VERSION file added: the engine's first versioned record. No user-facing release.
