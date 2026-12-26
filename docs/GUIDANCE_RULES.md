@@ -33,6 +33,7 @@ Everything is plain code (no AI). Each item carries a rule id and a source. Ever
 - GR-D2 Chandra Bala: day's Moon sign from natal Moon sign in 1,3,6,7,10,11 good, else weak (same list as GR-G2 for the Moon).
 - GR-D3 Tithi (n = 1..15 within the half-month): Rikta 4, 9, 14 and Amavasya (30): avoid new starts. Ekadashi (11, 26): fasting day in tradition.
 - GR-D4 Nakshatra class: Dhruva (Rohini, U.Phalguni, U.Ashadha, U.Bhadrapada): lasting starts. Chara (Punarvasu, Swati, Shravana, Dhanishta, Shatabhisha): travel. Mridu (Mrigashira, Chitra, Anuradha, Revati): arts, friendship. Kshipra (Ashwini, Pushya, Hasta): quick tasks, trade, learning. Ugra (Bharani, Magha, P.Phalguni, P.Ashadha, P.Bhadrapada) and Tikshna (Ardra, Ashlesha, Jyeshtha, Mula): avoid new starts, ok for forceful work. Mishra (Krittika, Vishakha): mixed.
+- GR-D4 activity lists (reference, unverified, one social media post; not used in the daily lines): data/muhurta-nakshatra-classes.json, read by core/muhurta.py.
 - GR-D5 Yoga: inauspicious: Vishkambha, Atiganda, Shula, Ganda, Vyaghata, Vajra, Vyatipata, Parigha, Vaidhriti.
 - GR-D6 Karana: Vishti (Bhadra) = half-tithi number n in 8, 15, 22, 29, 36, 43, 50, 57: avoid new starts while it runs.
 - GR-D7 Rahu Kaal = 1/8 of daylight; part number by weekday Mon 2, Tue 7, Wed 5, Thu 6, Fri 4, Sat 3, Sun 8. Do not start new work or sign.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 - 2026-12-26 (not released to users)
+
+- Muhurta data: the seven classes of the 27 nakshatras with the work each is said to suit, in data/muhurta-nakshatra-classes.json, rewritten from a post by @astrobrajesh (link in the file; unverified). core/muhurta.py looks a nakshatra up; tests/test_muhurta.py added. Daily guidance output is unchanged. Change CHG-P11-20261226-MUH.
+- 0.1.2 is left for the open pull request 11.
+
 ## 0.1.1 - 2026-12-12 (not released to users)
 
 - core/activation.py: the nakshatra age file path no longer points to another machine. It comes from the NAK_AGES_PATH environment variable, else a file inside this repo; a missing file gives no statements instead of an error.
