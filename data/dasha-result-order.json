@@ -1,0 +1,13 @@
+{
+ "status": "unverified",
+ "source_cleared": false,
+ "source": "Post by @WordsBySrinivas, 27 Dec 2026: https://x.com/WordsBySrinivas/status/2137031409973997674",
+ "note": "A generic rule, rewritten from the post; not checked against a classical or KP text.",
+ "rule": "Order in which a planet gives results during its dasha",
+ "order": [
+  "House occupied by the planet's star lord",
+  "Houses owned by its star lord",
+  "House occupied by the planet itself",
+  "Houses owned by the planet itself, if no planet is in its stars"
+ ]
+}
