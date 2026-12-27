@@ -1,0 +1,675 @@
+{
+ "status": "unverified",
+ "source_cleared": false,
+ "source": "Post by @TvamAstrology, 27 Dec 2026: https://x.com/TvamAstrology/status/2137141043988701686",
+ "note": "Traditional Lal Kitab beliefs, rewritten in brief from the post's images; not advice and not checked against the 1952 book here. source_says_1952 means the post says it checked that item in a Hindi transcription.",
+ "rules": [
+  "Take the house from a Lal Kitab chart (Aries is always house 1)",
+  "Match planet and house first",
+  "One remedy at a time",
+  "Only between sunrise and sunset",
+  "Continue 40 to 43 days; restart after a missed day",
+  "A blood relative may do it for you"
+ ],
+ "person_for_planet": {
+  "Sun": "father",
+  "Moon": "mother",
+  "Mars": "brothers",
+  "Mercury": "sister, daughter, paternal aunt",
+  "Jupiter": "guru, grandfather",
+  "Venus": "wife",
+  "Saturn": "uncles, workers",
+  "Rahu": "in-laws",
+  "Ketu": "son, maternal uncle"
+ },
+ "remedies": [
+  {
+   "planet": "Saturn",
+   "house": 1,
+   "remedy": "Milk and jaggery at a banyan's roots; tilak from the wet soil",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Saturn",
+   "house": 2,
+   "remedy": "Temple visits without footwear, 43 days",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 3,
+   "remedy": "Care for three dogs",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 4,
+   "remedy": "Give a crow milk or rice",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 5,
+   "remedy": "Temple almond offering; take half back",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 6,
+   "remedy": "Coconut and almonds into flowing water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 7,
+   "remedy": "Bury a sugar-filled flute somewhere quiet",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 8,
+   "remedy": "Bathe seated on wood or stone",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 9,
+   "remedy": "Rice or almonds into flowing water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 10,
+   "remedy": "Feed ten blind people",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 11,
+   "remedy": "Set out water in a vessel before major tasks",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Saturn",
+   "house": 12,
+   "remedy": "12 almonds in black cloth, iron pot, dark room",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 1,
+   "remedy": "Take nothing free of charge",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 2,
+   "remedy": "In-laws arrange public drinking water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 3,
+   "remedy": "Silver ring, left hand",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 4,
+   "remedy": "Carry square silver",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 5,
+   "remedy": "Bedside water overnight, given to a plant next morning",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 6,
+   "remedy": "At a son's birth distribute salt rather than sweets",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 7,
+   "remedy": "Make a small wall, pull it down, make it again",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 8,
+   "remedy": "Tandoor roti for dogs",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 9,
+   "remedy": "Heed the elder brother",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 10,
+   "remedy": "Do not let milk overflow on the stove",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 11,
+   "remedy": "Clay pot holding honey or sindoor",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mars",
+   "house": 12,
+   "remedy": "Sweeten the water offered to the Sun",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Rahu",
+   "house": 1,
+   "remedy": "Give away items associated with the Sun",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Rahu",
+   "house": 2,
+   "remedy": "Solid silver ball in the pocket",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 3,
+   "remedy": "No ivory in the home",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 4,
+   "remedy": "Coriander or almonds into flowing water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 5,
+   "remedy": "Small silver elephant in the house",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 6,
+   "remedy": "Have a black dog",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 7,
+   "remedy": "Six coconuts into a river",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 8,
+   "remedy": "Fennel under the pillow",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 9,
+   "remedy": "Daily saffron tilak",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 10,
+   "remedy": "Head covered, blue or black cap",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 11,
+   "remedy": "Drink from a silver glass",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Rahu",
+   "house": 12,
+   "remedy": "Dine in the kitchen",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 1,
+   "remedy": "Jaggery for monkeys",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 2,
+   "remedy": "Bow at a temple regularly",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 3,
+   "remedy": "Jaggery and rice into flowing water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 4,
+   "remedy": "A yellow item into flowing water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 5,
+   "remedy": "Give milk and sugar",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 6,
+   "remedy": "Gold ring, left hand",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 7,
+   "remedy": "No false promises",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 8,
+   "remedy": "After marriage, donate a black-and-white blanket to a place of worship",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Ketu",
+   "house": 9,
+   "remedy": "Small gold rectangle in the home",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 10,
+   "remedy": "Honey-filled silver pot in the home",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 11,
+   "remedy": "Have a black dog",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Ketu",
+   "house": 12,
+   "remedy": "Worship Ganesha",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 1,
+   "remedy": "Fit a hand pump at the family home",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 2,
+   "remedy": "Give coconut, mustard oil and almonds to a temple",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 3,
+   "remedy": "Serve rice or milk to others",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 4,
+   "remedy": "Feed the needy",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 5,
+   "remedy": "Kitchen on the east of the house",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 6,
+   "remedy": "Keep Ganga water at home",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 7,
+   "remedy": "Something sweet and a sip of water before going to work",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Sun",
+   "house": 8,
+   "remedy": "Jaggery into flowing water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 9,
+   "remedy": "Use inherited brassware; never sell it",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 10,
+   "remedy": "Do not wear blue or black",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 11,
+   "remedy": "Almonds by the head overnight, to a temple next day",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Sun",
+   "house": 12,
+   "remedy": "Always forgive enemies",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 1,
+   "remedy": "Use silver, not glass, for water and milk",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 2,
+   "remedy": "Square silver in the house foundation",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 3,
+   "remedy": "Offer every guest milk and water",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 4,
+   "remedy": "A vessel of milk at home before new work",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 5,
+   "remedy": "No abusive language",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 6,
+   "remedy": "Milk by day only",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Moon",
+   "house": 7,
+   "remedy": "Keep mother content",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 8,
+   "remedy": "Seek blessings by touching the feet of elders and children",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 9,
+   "remedy": "Square silver in the cupboard",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 10,
+   "remedy": "Store rain or river water at home for 15 years",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 11,
+   "remedy": "Milk at a Bhairav temple",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Moon",
+   "house": 12,
+   "remedy": "Gold earrings",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 1,
+   "remedy": "Prefer seated work in one place",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 2,
+   "remedy": "No sheep, goat or parrot as pets",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 3,
+   "remedy": "Feed birds",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 4,
+   "remedy": "Saffron tilak for 43 days",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 5,
+   "remedy": "Copper coin on white thread",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 6,
+   "remedy": "Bury a bottle of Ganga water in farm soil",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 7,
+   "remedy": "Stay out of business partnerships",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 8,
+   "remedy": "Rainwater in a container on the roof",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 9,
+   "remedy": "Nose piercing",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 10,
+   "remedy": "Rice and milk to a place of worship",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 11,
+   "remedy": "Silver chain at the neck",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Mercury",
+   "house": 12,
+   "remedy": "Set a new empty clay pitcher afloat in a river",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 1,
+   "remedy": "Serve cows",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 2,
+   "remedy": "Repair potholes outside the house",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 3,
+   "remedy": "Worship Durga; sweets and fruit at kanya puja",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 4,
+   "remedy": "Look after family elders",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 5,
+   "remedy": "Refuse donations and gifts",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 6,
+   "remedy": "Give a priest clothes",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 7,
+   "remedy": "No temple inside the home",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Jupiter",
+   "house": 8,
+   "remedy": "Ghee, potatoes and camphor to a temple",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 9,
+   "remedy": "Daily temple visit",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 10,
+   "remedy": "Clear the nose before beginning work",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 11,
+   "remedy": "Water a peepal",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Jupiter",
+   "house": 12,
+   "remedy": "Never give false testimony",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 1,
+   "remedy": "Take counsel before acting",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 2,
+   "remedy": "Turmeric-yellowed potatoes for cows",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 3,
+   "remedy": "Never insult one's wife",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 4,
+   "remedy": "Remarry one's own wife",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 5,
+   "remedy": "Serve cows and mother-like women",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 6,
+   "remedy": "Wife to wear a gold hair clip",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 7,
+   "remedy": "Serve a red cow; keep no white one",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 8,
+   "remedy": "Copper coin or flower into a dirty drain",
+   "source_says_1952": true
+  },
+  {
+   "planet": "Venus",
+   "house": 9,
+   "remedy": "Bury silver under a neem, 43 days",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 10,
+   "remedy": "Plaster the house's west wall with mud",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 11,
+   "remedy": "Donate oil on Saturday",
+   "source_says_1952": false
+  },
+  {
+   "planet": "Venus",
+   "house": 12,
+   "remedy": "Donate a cow",
+   "source_says_1952": false
+  }
+ ]
+}
