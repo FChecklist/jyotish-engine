@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.1.5 - 2026-12-27 (not released to users)
+
+- Dasha data: the order in which a planet gives results in its dasha, in data/dasha-result-order.json, rewritten from a post by @WordsBySrinivas (link in the file; unverified). Lal Kitab planet list relabelled as generic rules. Not used by any output. Change CHG-P11-20261227-DASHA.
+
 ## 0.1.4 - 2026-12-27 (not released to users)
 
-- Lal Kitab data: 108 remedies (nine planets, twelve houses), the six rules and the person linked to each planet, in data/lalkitab-house-remedies.json, rewritten in brief from a post by @TvamAstrology (link in the file; unverified, source not cleared). Not used by any output. Change CHG-P11-20261227-LK.
+- Lal Kitab data: 108 remedies (nine planets, twelve houses), the six rules and the generic rules of what each planet signifies, in data/lalkitab-house-remedies.json, rewritten in brief from a post by @TvamAstrology (link in the file; unverified, source not cleared). Not used by any output. Change CHG-P11-20261227-LK.
 
 ## 0.1.3 - 2026-12-26 (not released to users)
 

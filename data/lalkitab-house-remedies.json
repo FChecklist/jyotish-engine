@@ -11,7 +11,7 @@
   "Continue 40 to 43 days; restart after a missed day",
   "A blood relative may do it for you"
  ],
- "person_for_planet": {
+ "generic_rules_planet_signifies": {
   "Sun": "father",
   "Moon": "mother",
   "Mars": "brothers",
